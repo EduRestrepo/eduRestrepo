@@ -1,11 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=220&section=header&text=EDUARDO&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Technology%20Leader%20%7C%20Cloud%20Architect%20%7C%20AI%20Enthusiast&descSize=16&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=220&section=header&text=Eduardo%20Restrepo&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Technology%20Leadership%20%7C%20Enterprise%20Architecture%20%7C%20Innovation&descSize=15&descAlignY=58"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Global+Infrastructure+%26+Communications;Cloud+%26+Enterprise+Architecture;Cybersecurity+%26+DevSecOps;Artificial+Intelligence+%26+Automation;Build.+Automate.+Secure.+Innovate." alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=750&lines=Global+Infrastructure+%26+Communications+Director;Cloud+%26+Enterprise+Architecture;Cybersecurity+%26+DevSecOps;Artificial+Intelligence+%26+Automation;Technology.+People.+Innovation." alt="Professional introduction"/>
 
 ![Location](https://img.shields.io/badge/Based_in-Madrid,_Spain-1f6feb?style=flat-square)
 ![Origin](https://img.shields.io/badge/From-Colombia-FCD116?style=flat-square)
@@ -15,58 +13,57 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm Eduardo, a Colombian technology leader based in Madrid, Spain, passionate about enterprise architecture, cloud computing, cybersecurity, automation and artificial intelligence.
+I'm Eduardo Restrepo, a Colombian technology leader based in Madrid, Spain, passionate about technology, people and innovation.
 
-As a Global Infrastructure & Communications Director, I work at the intersection of business strategy and technology, combining executive leadership with hands-on engineering.
+As a **Global Infrastructure & Communications Director**, I combine strategic leadership with hands-on engineering, bridging business objectives and technology capabilities across international environments.
 
-My focus is on building secure, scalable and resilient technology ecosystems that support international business operations and digital transformation.
+My professional focus is on designing, securing and transforming enterprise technology ecosystems, enabling organizations to operate efficiently, securely and at scale.
+
+I believe that technology leadership goes beyond managing infrastructure. It is about empowering people, simplifying complexity and building sustainable solutions for the future.
 
 ```yaml
-eduardo:
-  role: Global Infrastructure & Communications Director
-  location: Madrid, Spain
+profile:
+  name: Eduardo Restrepo
   origin: Colombia
+  location: Madrid, Spain
+  role: Global Infrastructure & Communications Director
 
-  expertise:
+  focus:
     - Technology Leadership
     - Enterprise Architecture
-    - Hybrid & Multi-Cloud Infrastructure
-    - Cybersecurity & Zero Trust
-    - DevSecOps & Infrastructure as Code
+    - Cloud & Infrastructure
+    - Cybersecurity
+    - DevSecOps
     - Artificial Intelligence
 
-  mindset:
-    - Continuous Learning
-    - Automation First
+  principles:
+    - People First
     - Security by Design
+    - Automation First
+    - Continuous Improvement
     - Operational Excellence
 
-  interests:
-    - Self-hosted Infrastructure
-    - Local Large Language Models
-    - Intelligent AI Agents
-    - IoT & Embedded Systems
-    - Motorcycles
-    - Bass Guitar
+  mindset: Never stop learning
 ```
 
-## 🌐 Technology Leadership
+## 🌍 Technology Leadership
 
-- Global infrastructure and communications strategy.
-- International IT operations across Europe, the Americas and Asia.
-- Enterprise and hybrid cloud architecture.
-- Technology governance and operational excellence.
-- Cybersecurity, identity and infrastructure protection.
+- Global IT strategy and infrastructure management.
+- International technology operations across Europe, the Americas and Asia.
+- Enterprise architecture and technology transformation.
+- IT governance, risk management and compliance.
+- Technical team leadership and development.
+- Service management and operational excellence.
+- Technology modernization and strategic planning.
 - Business continuity and disaster recovery.
-- Infrastructure modernization and digital transformation.
-- Technical team leadership and service management.
+- Cloud adoption and infrastructure optimization.
 
-## ☁️ Cloud & Enterprise Infrastructure
+## ☁️ Cloud & Enterprise Architecture
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,linux,windows,docker,kubernetes&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,linux,windows,docker&theme=dark"/>
 </p>
 
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
@@ -74,16 +71,17 @@ eduardo:
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge)
 
-### AWS Ecosystem
+### Amazon Web Services
 
-- ECS & Fargate
-- EC2, EBS & Auto Scaling
-- API Gateway & Application Load Balancers
+- EC2, ECS & Fargate
+- API Gateway & Elastic Load Balancing
 - CloudFront, Route 53 & WAF
 - RDS, Aurora & DynamoDB
-- S3, SQS, SNS & EventBridge
-- IAM, KMS & AWS Backup
+- S3, EBS & AWS Backup
+- SQS, SNS & EventBridge
+- IAM, KMS & Secrets Manager
 - CloudWatch & CloudTrail
+- VPC & Cloud Networking
 
 ### Microsoft Ecosystem
 
@@ -94,76 +92,95 @@ eduardo:
 - Microsoft Purview
 - Active Directory & Group Policy
 - Azure Files & Hybrid Infrastructure
+- Identity & Endpoint Management
+
+### Enterprise Infrastructure
+
+- Virtualization & Data Centers
+- Enterprise Networking
+- Hybrid & Multi-Cloud Architecture
+- Storage & Backup Solutions
+- High Availability
+- Disaster Recovery
+- Infrastructure Modernization
 
 ## ⚙️ DevSecOps & Automation
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=terraform,docker,git,github,bitbucket,python,bash,powershell,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=terraform,docker,git,github,bitbucket,python,bash,powershell,vscode&theme=dark"/>
 </p>
 
-- Infrastructure as Code
-- Infrastructure automation
-- CI/CD and Git-based workflows
-- Cloud security and compliance
-- Monitoring and observability
-- Configuration management
-- Containerized architectures
+- Infrastructure as Code (IaC)
+- Infrastructure Automation
+- CI/CD & Git-based Workflows
+- Containerized Architectures
+- Cloud Security & Compliance
+- Configuration Management
+- Operational Automation
+- Infrastructure Lifecycle Management
+
+> Automate repetitive tasks. Simplify complexity. Build for scale.
 
 ## 🔐 Cybersecurity & Governance
 
 ![Zero Trust](https://img.shields.io/badge/Zero_Trust-0d1117?style=for-the-badge)
 ![IAM](https://img.shields.io/badge/Identity_%26_Access-0078D4?style=for-the-badge)
 ![Netskope](https://img.shields.io/badge/Netskope-00A9CE?style=for-the-badge)
-![Cortex](https://img.shields.io/badge/Cortex_XDR-FA582D?style=for-the-badge)
+![Cortex XDR](https://img.shields.io/badge/Cortex_XDR-FA582D?style=for-the-badge)
 ![Purview](https://img.shields.io/badge/Microsoft_Purview-6264A7?style=for-the-badge)
 ![AWS WAF](https://img.shields.io/badge/AWS_WAF-DD344C?style=for-the-badge)
 
 - Zero Trust Architecture
 - Identity & Access Management
-- Endpoint and infrastructure security
+- Endpoint & Infrastructure Protection
 - Data Loss Prevention
-- Vulnerability management
-- Cloud security posture
-- Security governance and compliance
-- Disaster recovery and resilience
+- Cloud Security Posture
+- Vulnerability Management
+- Security Governance & Compliance
+- Network Security
+- Business Resilience
 
-## 🤖 Artificial Intelligence
+> Security is an architectural principle, not an afterthought.
 
-I'm particularly interested in the intersection of artificial intelligence, enterprise technology and automation.
+## 🤖 Artificial Intelligence & Innovation
+
+I'm particularly interested in the intersection of artificial intelligence, enterprise architecture and automation.
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Copilot](https://img.shields.io/badge/Copilot_Studio-0078D4?style=for-the-badge)
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-0078D4?style=for-the-badge)
 ![AnythingLLM](https://img.shields.io/badge/AnythingLLM-1f2937?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-238636?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/Local_LLMs-0d1117?style=for-the-badge)
 
-### Areas of exploration
+### Areas of Exploration
 
-- Enterprise AI adoption
+- Enterprise AI Adoption
+- Intelligent AI Agents
+- Large Language Models
 - Retrieval-Augmented Generation (RAG)
-- Intelligent AI agents
-- Local and self-hosted language models
-- AI-powered infrastructure operations
-- Knowledge management systems
-- AI governance and security
+- Local & Self-Hosted AI
+- AI-Powered Infrastructure Operations
+- Knowledge Management Systems
+- AI Governance & Security
+- Intelligent Process Automation
 
-## 💻 Software & Personal Projects
+## 💻 Software Engineering & Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,typescript,nodejs,postgres,prisma,html,css,arduino&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cs,cpp,typescript,javascript,nextjs,nodejs,postgres,prisma,html,css&theme=dark"/>
 </p>
 
-I enjoy experimenting with technology beyond the enterprise environment, building personal applications, exploring open-source projects and running my own self-hosted infrastructure.
+Beyond infrastructure and technology leadership, I enjoy exploring software engineering and building solutions that address real-world problems.
 
-My personal technology lab is a space for learning, testing and experimenting with:
+My interests include:
 
-- Docker and self-hosted applications
-- Linux server administration
-- Local AI inference
-- Network services and DNS
-- IoT and ESP32
-- Full-stack application development
-- Infrastructure monitoring and automation
+- Full-Stack Application Development
+- API Design & Integration
+- Database Architecture
+- Microservices & Distributed Systems
+- Containerized Applications
+- Enterprise Application Integration
+- Automation Tools
 
 ## 📡 Monitoring & Observability
 
@@ -173,23 +190,68 @@ My personal technology lab is a space for learning, testing and experimenting wi
 ![New Relic](https://img.shields.io/badge/New_Relic-008C99?style=for-the-badge&logo=newrelic&logoColor=white)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge)
 
+- Infrastructure & Application Monitoring
+- Application Performance Management
+- Centralized Logging
+- Operational Visibility
+- Incident Management
+- Proactive Monitoring
+- Service Availability & Performance
+
+## 🧪 HomeLab & Technology Exploration
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,raspberrypi,arduino&theme=dark"/>
+</p>
+
+Technology is not only my profession, but also one of my greatest personal interests.
+
+My HomeLab is an environment for continuous learning, experimentation and innovation.
+
+- Self-Hosted Infrastructure
+- Linux Server Administration
+- Docker & Containerized Services
+- Local AI Inference
+- Network Services & DNS
+- IoT & Embedded Systems
+- ESP32 & Electronics
+- Open-Source Technologies
+- Home Automation
+
 ## 🏍️ Beyond Technology
 
-When I'm not working with technology, you'll probably find me:
+Outside the world of enterprise technology, I enjoy:
 
-- Exploring new roads on my motorcycle.
-- Playing bass guitar and listening to classic rock.
-- Experimenting with my HomeLab.
-- Learning about emerging technologies.
-- Building something new.
+- 🏍️ Motorcycles and adventure touring.
+- 🎸 Playing bass guitar.
+- 🎵 Classic rock music.
+- 🔧 Electronics and hardware experimentation.
+- 🧪 Exploring emerging technologies.
+- 🌎 Discovering new places and cultures.
 
-## 🎯 My Philosophy
+## 🤝 Leadership Philosophy
+
+I believe the best technology organizations are built around people, trust, collaboration and continuous improvement.
+
+Technology should empower people, enable business growth and create meaningful value.
+
+My approach to leadership is based on:
+
+- Empowering technical teams.
+- Encouraging ownership and autonomy.
+- Sharing knowledge and experience.
+- Promoting collaboration across cultures.
+- Making technology accessible and understandable.
+- Balancing innovation, security and business needs.
+- Leading by example.
+
+## 🌐 Connect with Me
 
 <div align="center">
 
-### BUILD · AUTOMATE · SECURE · INNOVATE
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo_Restrepo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-restrepo/)
 
-*"Technology is not just about systems. It's about building what comes next."*
+[![GitHub](https://img.shields.io/badge/GitHub-EduRestrepo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EduRestrepo)
 
 </div>
 
@@ -197,6 +259,12 @@ When I'm not working with technology, you'll probably find me:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=120&section=footer" width="100%"/>
+### BUILD · AUTOMATE · SECURE · INNOVATE
+
+**Technology. People. Purpose.**
+
+*"Technology is not just about systems. It's about empowering people and building what comes next."*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=120&section=footer"/>
 
 </div>
